@@ -16,13 +16,13 @@
 * [2.10 Timeframe](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.10-Specifications-%E2%80%90-Timeframe)
 
 **3. Gameplay**
-* [3. Overview]()
-* [3.1 Core gameplay-loop]()
-* [3.2 Other mechanics]()
-* [3.3 What happens during those actions?]()
-* [3.4 Resources]()
-* [3.5 Flow charts]()
-* [3.6 States]()
-* [3.7 Upgrades]()
+* [3. Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.-Gameplay-%E2%80%90-Overview)
+* [3.1 Core gameplay-loop](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.1-Gameplay-%E2%80%90-Core-gameplay%E2%80%90loop)
+* [3.2 Other mechanics](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.2-Gameplay-%E2%80%90-Other-mechanics)
+* [3.3 What happens during those actions?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.3-Gameplay-%E2%80%90-What-happens-during-those-actions%3F)
+* [3.4 Resources](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.4-Gameplay-%E2%80%90-Resources)
+* [3.5 Flow charts](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.5-Gameplay-%E2%80%90-Flow-charts)
+* [3.6 States](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.6-Gameplay-%E2%80%90-States)
+* [3.7 Upgrades](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.7-Gameplay-%E2%80%90-Upgrades)
 
 **4. The Game World**
