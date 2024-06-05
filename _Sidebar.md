@@ -14,3 +14,15 @@
 * [2.8 What makes Hecatomb unique?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.8-Specifications-%E2%80%90-What-makes-Hecatomb-unique%3F)
 * [2.9 Team](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.9-Specifications-%E2%80%90-Team)
 * [2.10 Timeframe](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.10-Specifications-%E2%80%90-Timeframe)
+
+**3. Gameplay**
+* [3. Overview]()
+* [3.1 Core gameplay-loop]()
+* [3.2 Other mechanics]()
+* [3.3 What happens during those actions?]()
+* [3.4 Resources]()
+* [3.5 Flow charts]()
+* [3.6 States]()
+* [3.7 Upgrades]()
+
+**4. The Game World**
