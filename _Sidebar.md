@@ -11,3 +11,6 @@
 * [2.5 Where does the game take place?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.5-Specifications-%E2%80%90-Where-does-the-game-the-place%3F)
 * [2.6 What does the player control?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.6-Specifications-%E2%80%90-What-does-the-player-control%3F)
 * [2.7 What is the main focus?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.7-Specifications-%E2%80%90-What-is-the-main-focus%3F)
+* [2.8 What makes Hecatomb unique?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.8-Specifications-%E2%80%90-What-makes-Hecatomb-unique%3F)
+* [2.9 Team](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.9-Specifications-%E2%80%90-Team)
+* [2.10 Timeframe](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.10-Specifications-%E2%80%90-Timeframe)
