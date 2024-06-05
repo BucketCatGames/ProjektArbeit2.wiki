@@ -1,4 +1,4 @@
-# *Wiki*
+# **Wiki**
 
 * [1. Design History](https://github.com/BucketCatGames/ProjektArbeit2/wiki)
 
