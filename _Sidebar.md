@@ -3,7 +3,9 @@
 * [1. Design History](https://github.com/BucketCatGames/ProjektArbeit2/wiki)
 
 **2. Specifications**
+
 * [2. Concept](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.-Specifications-%E2%80%90-Concept)
+
 * [2.1 Inspiration](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.1-Specifications-%E2%80%90-Inspiration)
 * [2.2 What is the game?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.2-Specifications-%E2%80%90-What-is-the-game%3F)
 * [2.3 Why is it being created?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.3-Specifications-%E2%80%90-Why-is-it-being-created%3F)
@@ -17,6 +19,7 @@
 
 **3. Gameplay**
 * [3. Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.-Gameplay-%E2%80%90-Overview)
+
 * [3.1 Core gameplay-loop](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.1-Gameplay-%E2%80%90-Core-gameplay%E2%80%90loop)
 * [3.2 Other mechanics](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.2-Gameplay-%E2%80%90-Other-mechanics)
 * [3.3 What happens during those actions?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.3-Gameplay-%E2%80%90-What-happens-during-those-actions%3F)
@@ -26,3 +29,74 @@
 * [3.7 Upgrades](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.7-Gameplay-%E2%80%90-Upgrades)
 
 **4. The Game World**
+* [4.1 Overview]()
+* [4.2 The physical world - Overview]()
+
+* [4.2.1 The physical world - Key locations & environment]()
+    * [4.2.2 The physical world - Travel]()
+    * [4.2.3 The physical world - Scale & room structure]()
+    * [4.2.4 The physical world - Objects]()
+    * [4.2.5 The physical world - Time]()
+
+**5. Controls**
+* [5.1 What are the controls for mouse and keyboard?]()
+
+* [5.2 What are the controls for controller?]()
+
+**6. Rendering system**
+* [6.1 Overview]()
+
+* [6.2 2D rendering]()
+* [6.3 Camera]()
+* [6.4 Game engine - Overview]()
+    * [6.4.1 Game engine detail #1]()
+
+**7. Game Characters**
+* [7.1 Overview]()
+
+* [7.2 Creating a character]()
+* [7.3 Enemies]()
+* [7.4 Animations of characters]()
+
+**8. User interface**
+* [8.1 Overview]()
+
+* [8.2 User interface detail #1]()
+
+**9. Musical scores and sound effects]()
+* [9.1 Overview]()
+
+* [9.2 What applications are used for music and sound]()
+* [9.3 Sound design]()
+
+**10. Single-player game**
+* [10.1 Overview]()
+
+* [10.2 Lore]()
+* [10.3 Hours of gameplay]()
+* [10.4 Victory conditions]()
+
+**11. Extra miscellaneous stuff**
+* [11.1 Elevator Pitch]()
+
+* [11.2 Lore-story-plot broken down]()
+* [11.3 Triangle of weirdness]()
+
+**12. Objects appendix**
+* [12. Objects appendix]()
+
+**13. User interface appendix**
+* [13. User interface appendix]()
+
+**14. Character rendering and animation appendix**
+* [14. Appendix]()
+
+**15. Cutscenes**
+* [15.1 Introduction cutscene]()
+
+* [15.2 Boss-entrance cutscene]()
+* [15.3 Ending cutscenes]()
+* [15.4 Other cutscenes]()
+
+**16. Source index**
+* [16.1 Online sources]()
