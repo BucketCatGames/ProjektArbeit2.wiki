@@ -52,7 +52,7 @@
 
 
 **7. Game Characters**
-* [7.1 Overview]()
+* [7.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/7.1-Overview)
 
 * [7.2 Creating a character]()
 * [7.3 Enemies]()
