@@ -76,10 +76,10 @@
 * [10.4 Victory conditions](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.4-Victory-conditions)
 
 **11. Extra miscellaneous stuff**
-* [11.1 Elevator Pitch]()
+* [11.1 Elevator Pitch](https://github.com/BucketCatGames/ProjektArbeit2/wiki/11.1-Elevator-Pitch)
 
-* [11.2 Lore-story-plot broken down]()
-* [11.3 Triangle of weirdness]()
+* [11.2 Lore-story-plot broken down](https://github.com/BucketCatGames/ProjektArbeit2/wiki/11.2-Lore%E2%80%90story%E2%80%90plot-broken-down)
+* [11.3 Triangle of weirdness](https://github.com/BucketCatGames/ProjektArbeit2/wiki/11.3-Triangle-of-weirdness)
 
 **12. Objects appendix**
 * [12. Objects appendix]()
