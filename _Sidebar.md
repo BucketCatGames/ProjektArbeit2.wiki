@@ -54,12 +54,12 @@
 **7. Game Characters**
 * [7.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/7.1-Overview)
 
-* [7.2 Creating a character]()
-* [7.3 Enemies]()
-* [7.4 Animations of characters]()
+* [7.2 Creating a character](https://github.com/BucketCatGames/ProjektArbeit2/wiki/7.2-Creating-a-character)
+* [7.3 Enemies](https://github.com/BucketCatGames/ProjektArbeit2/wiki/7.3-Enemies)
+* [7.4 Animations of characters](https://github.com/BucketCatGames/ProjektArbeit2/wiki/7.4-Animations-of-characters)
 
 **8. User interface**
-* [8.1 Overview]()
+* [8.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/8.1-Overview)
 
 * [8.2 User interface detail #1]()
 
