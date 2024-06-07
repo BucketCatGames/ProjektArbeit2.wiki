@@ -41,7 +41,7 @@
 **5. Controls**
 * [5.1 What are the controls for mouse and keyboard?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/5.1-What-are-the-controls-for-mouse-and-keyboard%3F)
 
-* [5.2 What are the controls for controller?]()
+* [5.2 What are the controls for controller?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/5.2-What-are-the-controls-for-controller%3F)
 
 **6. Rendering system**
 * [6.1 Overview]()
