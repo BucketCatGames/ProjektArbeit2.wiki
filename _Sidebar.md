@@ -39,7 +39,7 @@
     * [4.2.5 The physical world - Time](https://github.com/BucketCatGames/ProjektArbeit2/wiki/4.2.5-The-physical-world-%E2%80%90-Time)
 
 **5. Controls**
-* [5.1 What are the controls for mouse and keyboard?]()
+* [5.1 What are the controls for mouse and keyboard?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/5.1-What-are-the-controls-for-mouse-and-keyboard%3F)
 
 * [5.2 What are the controls for controller?]()
 
