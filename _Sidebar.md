@@ -61,9 +61,8 @@
 **8. User interface**
 * [8.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/8.1-Overview)
 
-* [8.2 User interface detail #1]()
 
-**9. Musical scores and sound effects]()
+**9. Musical scores and sound effects**
 * [9.1 Overview]()
 
 * [9.2 What applications are used for music and sound]()
