@@ -69,11 +69,11 @@
 * [9.3 Sound design](https://github.com/BucketCatGames/ProjektArbeit2/wiki/9.3-Sound-design)
 
 **10. Single-player game**
-* [10.1 Overview]()
+* [10.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.1-Overview)
 
-* [10.2 Lore]()
-* [10.3 Hours of gameplay]()
-* [10.4 Victory conditions]()
+* [10.2 Lore](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.2-Lore)
+* [10.3 Hours of gameplay](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.3-Hours-of-gameplay)
+* [10.4 Victory conditions](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.4-Victory-conditions)
 
 **11. Extra miscellaneous stuff**
 * [11.1 Elevator Pitch]()
