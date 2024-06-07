@@ -63,10 +63,10 @@
 
 
 **9. Musical scores and sound effects**
-* [9.1 Overview]()
+* [9.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/9.1-Overview)
 
-* [9.2 What applications are used for music and sound]()
-* [9.3 Sound design]()
+* [9.2 What applications are used for music and sound](https://github.com/BucketCatGames/ProjektArbeit2/wiki/9.2-What-applications-are-used-for-music-and-sound)
+* [9.3 Sound design](https://github.com/BucketCatGames/ProjektArbeit2/wiki/9.3-Sound-design)
 
 **10. Single-player game**
 * [10.1 Overview]()
