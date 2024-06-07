@@ -82,20 +82,20 @@
 * [11.3 Triangle of weirdness](https://github.com/BucketCatGames/ProjektArbeit2/wiki/11.3-Triangle-of-weirdness)
 
 **12. Objects appendix**
-* [12. Objects appendix]()
+* [12. Objects appendix](https://github.com/BucketCatGames/ProjektArbeit2/wiki/12.-Objects-appendix)
 
 **13. User interface appendix**
-* [13. User interface appendix]()
+* [13. User interface appendix](https://github.com/BucketCatGames/ProjektArbeit2/wiki/13.-User-interface-appendix)
 
 **14. Character rendering and animation appendix**
-* [14. Appendix]()
+* [14. Appendix](https://github.com/BucketCatGames/ProjektArbeit2/wiki/14.-Appendix)
 
 **15. Cutscenes**
-* [15.1 Introduction cutscene]()
+* [15.1 Introduction cutscene](https://github.com/BucketCatGames/ProjektArbeit2/wiki/15.1-Introduction-cutscene)
 
-* [15.2 Boss-entrance cutscene]()
-* [15.3 Ending cutscenes]()
-* [15.4 Other cutscenes]()
+* [15.2 Boss-entrance cutscene](https://github.com/BucketCatGames/ProjektArbeit2/wiki/15.2-Boss%E2%80%90entrance-cutscene)
+* [15.3 Ending cutscenes](https://github.com/BucketCatGames/ProjektArbeit2/wiki/15.3-Ending-cutscenes)
+* [15.4 Other cutscenes](https://github.com/BucketCatGames/ProjektArbeit2/wiki/15.4-Other-cutscenes)
 
 **16. Source index**
-* [16.1 Online sources]()
+* [16.1 Online sources](https://github.com/BucketCatGames/ProjektArbeit2/wiki/16.1-Online-sources)
