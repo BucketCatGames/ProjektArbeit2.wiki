@@ -34,7 +34,7 @@
 
 * [4.2.1 The physical world - Key locations & environment](https://github.com/BucketCatGames/ProjektArbeit2/wiki/4.2.2-The-physical-world-%E2%80%90-Key-locations-&-environment)
     * [4.2.2 The physical world - Travel](https://github.com/BucketCatGames/ProjektArbeit2/wiki/4.2.2-The-physical-world-%E2%80%90-Travel)
-    * [4.2.3 The physical world - Scale & room structure](https://github.com/BucketCatGames/ProjektArbeit2/wiki/4.2.4-The-physical-world-%E2%80%90-Scale-&-room-structure)
+    * [4.2.3 The physical world - Scale & room structure](https://github.com/BucketCatGames/ProjektArbeit2/wiki/4.2.3-The-physical-world-%E2%80%90-Scale-&-room-structure)
     * [4.2.4 The physical world - Objects]()
     * [4.2.5 The physical world - Time]()
 
