@@ -27,6 +27,7 @@
 * [3.5 Flow charts](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.5-Gameplay-%E2%80%90-Flow-charts)
 * [3.6 States](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.6-Gameplay-%E2%80%90-States)
 * [3.7 Upgrades](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.7-Gameplay-%E2%80%90-Upgrades)
+* [3.8 Progress] (https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.8-Gameplay-%E2%80%90-Progress)
 
 **4. The Game World**
 * [4.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/4.1-The-Game-World-%E2%80%90-Overview)
