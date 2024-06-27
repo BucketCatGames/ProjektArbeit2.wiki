@@ -60,7 +60,7 @@
 * [7.4 Animations of characters](https://github.com/BucketCatGames/ProjektArbeit2/wiki/7.4-Animations-of-characters)
 
 **8. User interface**
-* [8.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/8.1-Overview)
+* [8.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/8.1-Overview-&-Concepts)
 
 
 **9. Musical scores and sound effects**
