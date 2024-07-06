@@ -18,7 +18,7 @@
 * [2.10 Timeframe](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.10-Specifications-%E2%80%90-Timeframe)
 
 **3. Gameplay**
-* [3. Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.-Gameplay-%E2%80%90-Overview)
+* [3. Overview - Difficulty, Interactionssystem, Fightsystem](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.-Gameplay-%E2%80%90-Overview-(Difficulty,-Interactionssystem,-Fightsystem))
 
 * [3.1 Core gameplay-loop](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.1-Gameplay-%E2%80%90-Core-gameplay%E2%80%90loop)
 * [3.2 Other mechanics](https://github.com/BucketCatGames/ProjektArbeit2/wiki/3.2-Gameplay-%E2%80%90-Other-mechanics)
