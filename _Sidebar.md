@@ -72,7 +72,7 @@
 **10. Single-player game**
 * [10.1 Overview](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.1-Overview)
 
-* [10.2 Lore](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.2-Lore,-goal-and-conflict)
+* [10.2 Lore, goal and conflict](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.2-Lore,-goal-and-conflict)
 * [10.3 Hours of gameplay](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.3-Hours-of-gameplay)
 * [10.4 Victory conditions](https://github.com/BucketCatGames/ProjektArbeit2/wiki/10.4-Victory-conditions)
 
