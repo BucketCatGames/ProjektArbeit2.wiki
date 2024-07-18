@@ -9,7 +9,9 @@
 * [2.1 Inspiration](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.1-Specifications-%E2%80%90-Inspiration)
 * [2.2 What is the game?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.2-Specifications-%E2%80%90-What-is-the-game%3F)
 * [2.3 Why is it being created?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.3-Specifications-%E2%80%90-Why-is-it-being-created%3F)
-* [2.4 Who is the target audience?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.4-Specifications-%E2%80%90-Who-is-the-target-audience%3F)
+* [2.4 Who is the target audience?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.4-Specifications-%E2%80%90-Who-is-the-target-audien
+[Style Guide Art Department, Hecatomb, G. Klaws.pdf](https://github.com/user-attachments/files/16289383/Style.Guide.Art.Department.Hecatomb.G.Klaws.pdf)
+ce%3F)
 * [2.5 Where does the game take place?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.5-Specifications-%E2%80%90-Where-does-the-game-take-place%3F)
 * [2.6 What does the player control?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.6-Specifications-%E2%80%90-What-does-the-player-control%3F)
 * [2.7 What is the main focus?](https://github.com/BucketCatGames/ProjektArbeit2/wiki/2.7-Specifications-%E2%80%90-What-is-the-main-focus%3F)
